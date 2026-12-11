@@ -19,7 +19,7 @@ export default [
     heading: "Freelance",
     subheading: "Front End Developer",
     start: "2022/04/01",
-    end: "Present",
+    end: "2025/12/01",
   },
   {
     id: "swc",

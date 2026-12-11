@@ -1,6 +1,7 @@
 import type { Project } from "./../components/Portfolio";
 import pennypath from "./../assets/imgs/pennypath.webp";
 import ismael from "./../assets/imgs/ismael.webp";
+import zentos from "./../assets/imgs/zentos.webp";
 import marcfashion from "./../assets/imgs/marcfashion.webp";
 import moneymoon from "./../assets/imgs/moneymoon.webp";
 import reelr from "./../assets/imgs/reelr.webp";
@@ -37,6 +38,16 @@ export default [
     tab: "software",
   },
   {
+    id: "zentos",
+    img: zentos,
+    title: "Zentos",
+    type: "Side Project",
+    date: "December 2026",
+    brief:
+      "Zentos is an expenses and earnings tracking app that helps users see how much they've spent, earned and what's their current balance month by month.",
+    tab: "software",
+  },
+  {
     id: "Reelr",
     img: reelr,
     title: "Reelr",
@@ -58,16 +69,6 @@ export default [
     tab: "software",
   },
   {
-    id: "ismael_sarmiento",
-    img: ismael,
-    title: "Ismael Sarmiento",
-    type: "Website & Business Card",
-    date: "February 2025",
-    brief:
-      "A landing/personal portfolio web for Dr. Ismael Sarmiento, a psychologist based in Cuenca, Ecuador.",
-    tab: "software",
-  },
-  {
     id: "marcfashion",
     img: marcfashion,
     title: "Marcfashion",
@@ -75,6 +76,16 @@ export default [
     date: "April 2023",
     brief:
       "Marcfashion is a taylor shop based in Ecuador that creates personalized, modern and hight-quality suits for their clients.",
+    tab: "software",
+  },
+  {
+    id: "ismael_sarmiento",
+    img: ismael,
+    title: "Ismael Sarmiento",
+    type: "Website & Business Card",
+    date: "February 2025",
+    brief:
+      "A landing/personal portfolio web for Dr. Ismael Sarmiento, a psychologist based in Cuenca, Ecuador.",
     tab: "software",
   },
   {
